@@ -49,4 +49,4 @@ recovering from.
 
 ## License
 
-MIT
+Unlicense
